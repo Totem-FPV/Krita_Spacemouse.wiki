@@ -6,3 +6,5 @@
 - Variable logging feedback allows for targeted troubleshooting by controlling the verbosity of the Log Tab.
 
 - Global Sensitivity and Dead Zone settings allow for quick adjustment to match your current workflow needs. Higher Sensitivity = faster movement. Higher Dead Zone = less prone to accidental movement.
+
+1 Long Press Duration slider allows for customizing Long Press button events. 
