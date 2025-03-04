@@ -1,3 +1,3 @@
-[[https://raw.githubusercontent.com/Totem-FPV/Krita_Spacemouse/main/krita_spacemouse/images/Buttons_Configurator.png]]
+[[https://raw.githubusercontent.com/Totem-FPV/Krita_Spacemouse/main/krita_spacemouse/images/Button_Configurator.png]]
 
 The Buttons Configurator allows for the selected button to be mapped to any available action in the [Krita Actions Menu](Krita-Actions-Menu). Up to 5 modifiers (Shift, Ctrl, Alt, Meta, and Super) can be mapped, allowing stacking of related actions to a single button for an easy and organized workflow.
