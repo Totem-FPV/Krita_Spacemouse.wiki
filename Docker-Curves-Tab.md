@@ -5,5 +5,7 @@
 
 - Bundled with 7 predefined presets (Linear, Ease-In, Ease-Out, Ease-In-Out, Steep, Slow Center, Fast Edges), and providing savable user definable profiles. The perfect feel for canvas navigation is always at your fingertips.
 
+- To create custom presets, click and drag the control points in any preset to customize the curve, right click to release the control point. You can then name and save your custom curve.
+
 - Settings persist across sessions, allowing you to jump right back into your work after restarting Krita.
 
