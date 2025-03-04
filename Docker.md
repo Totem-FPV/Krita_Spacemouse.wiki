@@ -13,9 +13,9 @@
 
 ![Curves Tab](https://raw.githubusercontent.com/Totem-FPV/Krita_Spacemouse/main/krita_spacemouse/images/Curves_Tab.png)
 
-- Each of the canvas' 4 axes of motion can be independently tweaked to feel just as you would like. Allow quick jumps around the canvas while maintaining precise control near center stick, or opt for a linear response from center to edge. The choice is yours!
+- Each of the canvas' 4 axes of motion can be independently tweaked to feel just as you would like. Allow quick jumps around the canvas while maintaining precise control near center stick, or opt for a linear response from center to edge.
 
-- Bundled with 5 predefined presets (Linear, Ease-In, Ease-Out, Ease-In-Out, and Steep), and providing saveable user definable profiles, the perfect feel for canvas navigation is always at your fingertips. Settings persist across sessions, allowing you to jump right back into your work after restarting Krita.
+- Bundled with 7 predefined presets (Linear, Ease-In, Ease-Out, Ease-In-Out, Steep, Slow Center, and Fast Edges), and providing saveable user definable profiles, the perfect feel for canvas navigation is always at your fingertips. Settings persist across sessions, allowing you to jump right back into your work after restarting Krita.
 
 - [Advanced Tab](Docker-Advanced-Tab)
 
