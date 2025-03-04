@@ -13,10 +13,27 @@
 
 ![Curves Tab](https://raw.githubusercontent.com/Totem-FPV/Krita_Spacemouse/main/krita_spacemouse/images/Curves_Tab.png)
 
+- Each of the canvas' 4 axes of motion can be independently tweaked to feel just as you would like. Allow quick jumps around the canvas while maintaining precise control near center stick, or opt for a linear response from center to edge. The choice is yours!
+
+- Bundled with 5 predefined presets (Linear, Ease-In, Ease-Out, Ease-In-Out, and Steep), and providing saveable user definable profiles, the perfect feel for canvas navigation is always at your fingertips. Settings persist across sessions, allowing you to jump right back into your work after restarting Krita.
+
 - [Advanced Tab](Docker-Advanced-Tab)
 
 ![Advanced Tab](https://raw.githubusercontent.com/Totem-FPV/Krita_Spacemouse/main/krita_spacemouse/images/Advanced_Tab.png)
 
+- User-definable polling rate allows you to strike your own balance between performance and resource usage. A lower polling rate increases the precision of input at the cost of system resource consumption.
+
+- Variable logging feedback allows for targeted troubleshooting by controlling the verbosity of the Log Tab.
+
+
 - [Log Tab](Docker-Log-Tab)
 
 ![Log Tab](https://raw.githubusercontent.com/Totem-FPV/Krita_Spacemouse/main/krita_spacemouse/images/Log_Tab.png)
+
+- Useful for debugging troublesome behavior, the Log Tab gives you insight into the health of the plugin. Freeze the output for easy reading, copy the log contents to assist others in helping you troubleshoot, or clear the contents to start anew.
+
+## Additional Features
+
+- Quick-View button feature (Buttons V1-V3 by default) allows for quickly storing and retrieving up to 3 canvas views. Save your current view (including canvas Location, Rotation and Zoom level) and return at the touch of a button. Jump between your current point of focus and your reference image, or bounce between details and full face or character views instantly.
+
+
