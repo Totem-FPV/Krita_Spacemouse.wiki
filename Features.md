@@ -6,5 +6,5 @@
 
 - Quick-View button feature (Buttons V1-V3 by default) allows for quickly storing and retrieving up to 3 canvas views. Save your current view (including canvas Location, Rotation and Zoom level) and return at the touch of a button. Jump between your current point of focus and your reference image, or bounce between details and full face or character views instantly.
 
-Suggested Usage: Found in the [Krita Actions Menu](Krita-Actions-Menu) under `view/store_view_1` and `view/recall_view_1`, map store_recall_1 to Shift+V1 and recall_view_1 to V1. Than simply press Shift+V1 to store your current view. After that you can return at any time by simply pressing V1. (Note: Buttons V1-V3 are alread setup with this configuration).
+Suggested Usage: Found in the [Krita Actions Menu](Krita-Actions-Menu) under `view/store_view_1` and `view/recall_view_1`, map store_recall_1 to Shift+V1 and recall_view_1 to V1. Than simply press Shift+V1 to store your current view. After that you can return at any time by simply pressing V1. (Note: Buttons V1-V3 are already setup with this configuration).
 
