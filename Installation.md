@@ -1,13 +1,13 @@
 ## Dependencies
 
-krita (5.2.x or later)
-python (3.11/3.12)
-python-pyqt5
-qt5-base
-python-pyqtgraph (includes NumPy)
-python-pyautogui
-libspnav
-spacenavd
+- krita (5.2.x or later)
+- python (3.11/3.12)
+- python-pyqt5
+- qt5-base
+- python-pyqtgraph (includes NumPy)
+- python-pyautogui
+- libspnav
+- spacenavd
 
 ## Installation (Currently Linux-only)
 
