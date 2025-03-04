@@ -1,5 +1,5 @@
 ## Curves Tab
-![Curves Tab](https://raw.githubusercontent.com/Totem-FPV/Krita_Spacemouse/main/krita_spacemouse/images/Krita_Spacemouse_Curves_Tab.png)
+![Curves Tab](https://raw.githubusercontent.com/Totem-FPV/Krita_Spacemouse/main/krita_spacemouse/images/Curves_Tab.png)
 
 - Each of the canvas' 4 axes of motion can be independently tweaked to feel just as you would like. Custom Bézier curves allow for quick jumps around the canvas while maintaining precise control near center stick, or opt for a linear response from center to edge. The choice is yours!
 
