@@ -4,7 +4,7 @@
 
 ## Tabs
 - [Buttons Tab](Docker-Buttons-Tab)
-(https://raw.githubusercontent.com/Totem-FPV/Krita_Spacemouse/main/krita_spacemouse/images/Krita_Spacemouse_Buttons_Tab.png)
+![Buttons Tab](https://raw.githubusercontent.com/Totem-FPV/Krita_Spacemouse/main/krita_spacemouse/images/Krita_Spacemouse_Buttons_Tab.png)
 - [Curves Tab](Docker-Curves-Tab)
 - [Advanced Tab](Docker-Advanced-Tab)
 - [Log Tab](Docker-Log-Tab)
