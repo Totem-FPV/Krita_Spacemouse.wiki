@@ -19,4 +19,4 @@
 
 **Add Docker**: `Settings > Dockers > SpaceMouse Controls`.
 
-**Note**: Buttons in spnav, including modifier keys, must pass through as normal buttons. Setting Shift key to Shift in spnav will remove all functionality from that key in Krita.
+**Note**: Buttons in spnav, including modifier keys, must pass through as normal buttons. Setting Shift key to Shift in spnavcfg will remove all functionality from that key in Krita.
