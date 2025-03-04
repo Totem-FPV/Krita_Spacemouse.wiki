@@ -1,3 +1,2 @@
 - [Home](Home)
 - [Installation](Installation)
-- [Docker](Using the Docker)
