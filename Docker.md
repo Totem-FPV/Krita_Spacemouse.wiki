@@ -11,7 +11,7 @@
 ![Curves Tab](https://raw.githubusercontent.com/Totem-FPV/Krita_Spacemouse/main/krita_spacemouse/images/Krita_Spacemouse_Curves_Tab.png)
 - [Advanced Tab](Docker-Advanced-Tab)
 
-![Advanced Tab](https://raw.githubusercontent.com/Totem-FPV/Krita_Spacemouse/main/krita_spacemouse/images/Krita_Spacemouse_Buttons_Advanced.png)
+![Advanced Tab](https://raw.githubusercontent.com/Totem-FPV/Krita_Spacemouse/main/krita_spacemouse/images/Krita_Spacemouse_Advanced_Tab.png)
 - [Log Tab](Docker-Log-Tab)
 
 ![Log Tab](https://raw.githubusercontent.com/Totem-FPV/Krita_Spacemouse/main/krita_spacemouse/images/Krita_Spacemouse_Log_Tab.png)
