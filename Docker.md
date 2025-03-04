@@ -27,6 +27,7 @@
 
 - Variable logging feedback allows for targeted troubleshooting by controlling the verbosity of the Log Tab.
 
+- Global Sensitivity and Dead Zone settings allow for quick adjustment to match your current workflow needs.
 
 - [Log Tab](Docker-Log-Tab)
 
