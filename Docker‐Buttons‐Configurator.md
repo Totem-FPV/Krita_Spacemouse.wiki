@@ -1,0 +1,3 @@
+(https://raw.githubusercontent.com/Totem-FPV/Krita_Spacemouse/main/krita_spacemouse/images/Buttons_Configurator.png)
+
+The Docker Buttons Configurator allows mapping the selected button to any of the available Actions in the [Krita Actions Menu](Krita-Actions-Menu). Up to 5 modifier keys (Shift, Ctrl, Alt, Super, and Meta) allow you to group many similar actions to the same button for an organized and convenient workflow.
