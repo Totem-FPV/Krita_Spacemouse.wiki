@@ -1,4 +1,3 @@
 - [Home](Home)
 - [Installation](Installation)
-- [Usage](Usage)
-- [Configuration](Configuration)
+- [Docker](Using the Docker)
