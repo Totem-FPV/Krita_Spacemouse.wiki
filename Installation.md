@@ -1,3 +1,14 @@
+## Dependencies
+
+krita (5.2.x or later)
+python (3.11/3.12)
+python-pyqt5
+qt5-base
+python-pyqtgraph (includes NumPy)
+python-pyautogui
+libspnav
+spacenavd
+
 ## Installation (Currently Linux-only)
 
 **Zip**: Unpack to `~/.local/share/krita/pykrita/`.
