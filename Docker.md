@@ -34,6 +34,6 @@
 
 ## Additional Features
 
-- Quick-View button feature (Buttons V1-V3 by default) allows for quickly storing and retrieving up to 3 canvas views. Save your current view (including canvas Location, Rotation and Zoom level) and return at the touch of a button. Jump between your current point of focus and your reference image, or bounce between details and full face or character views instantly.
+- Quick-View button feature (buttons V1-V3 by default) allows for quickly storing and retrieving up to 3 canvas views. Save your current view (including canvas Location, Rotation and Zoom level) and return at the touch of a button. Jump between your current point of focus and your reference image, or bounce between details and full face or character views instantly.
 
 
