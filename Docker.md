@@ -7,7 +7,7 @@
 
 ![Buttons Tab](https://raw.githubusercontent.com/Totem-FPV/Krita_Spacemouse/main/krita_spacemouse/images/Buttons_Tab.png)
 
-- The Buttons Tab provides an interactive view of the SpaceMouse's control console. Clicking on the Puck (the SpaceMouse's center motion joystick) will launch the [Puck Configurator](Docker-Puck-Configurator). Likewise, clicking a button will bring up the [Buttons Configurator](Docker-Buttons-Configurator).
+- The Buttons Tab provides an interactive view of the SpaceMouse's control console. Clicking on the Puck (the SpaceMouse's center motion joystick) will launch the [Puck Configurator](Docker-Puck-Configurator). Likewise, clicking a button will bring up the [Button Configurator](Docker-Button-Configurator).
 
 - [Curves Tab](Docker-Curves-Tab)
 
