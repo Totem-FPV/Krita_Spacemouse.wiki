@@ -8,3 +8,4 @@
   - [Advanced Tab](Docker-Advanced-Tab)
   - [Log Tab](Docker-Log-Tab)
 - [Features](Features)
+- [Contribute](Contribute)
