@@ -8,5 +8,5 @@
   - [Advanced Tab](Docker-Advanced-Tab)
   - [Log Tab](Docker-Log-Tab)
 - [Features](Features)
-- [Bugs and Limitations](Bugs and Limitations)
+- [Known Bugs](Known Bugs)
 - [Contribute](Contribute)
