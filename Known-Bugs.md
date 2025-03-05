@@ -1,4 +1,4 @@
-## Bugs and Limitations
+## Known Bugs
 
 - Due to limitations within Krita's API it is currently not possible to paint while the canvas is in motion, and wild unpredictable behavior may occur when attempted.
 
