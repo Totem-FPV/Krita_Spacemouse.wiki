@@ -1,7 +1,7 @@
 ## Dependencies
 
 - krita (5.2.x or later)
-- python (3.11/3.12)
+- python (3.11+)
 - python-pyqt5
 - qt5-base
 - python-pyqtgraph (includes NumPy)
