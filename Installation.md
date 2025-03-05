@@ -4,7 +4,7 @@
 - python (3.11+)
 - python-pyqt5
 - qt5-base
-- python-pyqtgraph (includes NumPy)
+- python-pyqtgraph
 - python-pyautogui
 - libspnav
 - spacenavd
