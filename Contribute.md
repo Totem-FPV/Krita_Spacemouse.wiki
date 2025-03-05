@@ -4,4 +4,4 @@
 
 ## Support me
 
-- If you found this plugin useful and want to support me, you can subscribe to my (currently very limited) [YouTube Channel](https://www.youtube.com/@TotemFPV), or purchase custom apparel featuring my original artwork from 
+- If you found this plugin useful and want to support me, you can subscribe to my (currently very limited) [YouTube Channel](https://www.youtube.com/@TotemFPV), or purchase custom apparel featuring my original artwork from [DeathwishDaily.com](https://deathwishdaily.com).
