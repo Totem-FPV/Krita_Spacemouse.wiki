@@ -1,4 +1,5 @@
 - [Home](Home)
+- [Features](Features)
 - [Installation](Installation)
 - [Docker](Docker)
   - [Buttons Tab](Docker-Buttons-Tab)
@@ -7,6 +8,5 @@
   - [Curves Tab](Docker-Curves-Tab)
   - [Advanced Tab](Docker-Advanced-Tab)
   - [Log Tab](Docker-Log-Tab)
-- [Features](Features)
 - [Bugs and Limitations](Bugs-and-Limitations)
 - [Contribute](Contribute)
